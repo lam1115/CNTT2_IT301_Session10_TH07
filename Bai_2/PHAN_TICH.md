@@ -85,9 +85,6 @@ Ký hiệu `F` là vị trí đầu hàng.
 
 ### Kết quả đo trên máy thực hiện
 
-Phiên bản Python: ........................................  
-CPU / máy đo: ..............................................
-
 |      n | Giải pháp 1 (ms) | Giải pháp 2 (ms) |
 | -----: | ---------------: | ---------------: |
 | 20.000 |         ........ |         ........ |
@@ -106,4 +103,3 @@ Chọn **QueueV2 – mảng vòng** cho hệ thống cáp treo Vinpearl. Khu ch�
 
 QueueV1 vẫn dễ đọc và phù hợp để minh họa hàng đợi cơ bản, nhưng thao tác lấy đầu O(n) khiến hiệu năng giảm khi số lượng khách tăng.
 
-_Điền phiên bản Python, thông tin máy và số đo benchmark thực tế trước khi nộp._
