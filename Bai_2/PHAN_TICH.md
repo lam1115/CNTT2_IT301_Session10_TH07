@@ -83,13 +83,6 @@ Ký hiệu `F` là vị trí đầu hàng.
 | Dễ bảo trì      | Code ngắn, dễ sửa                        | Cần cẩn thận khi cập nhật chỉ số vòng                            |
 | Phù hợp ngày lễ | Kém hơn khi hàng dài và lấy đầu liên tục | Phù hợp hơn với hàng chờ lớn, thao tác hai đầu không dời phần tử |
 
-### Kết quả đo trên máy thực hiện
-
-|      n | Giải pháp 1 (ms) | Giải pháp 2 (ms) |
-| -----: | ---------------: | ---------------: |
-| 20.000 |         ........ |         ........ |
-| 40.000 |         ........ |         ........ |
-| 80.000 |         ........ |         ........ |
 
 Nhận xét theo kết quả đo thực tế:
 
